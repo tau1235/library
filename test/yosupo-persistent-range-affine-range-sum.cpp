@@ -4,7 +4,7 @@
 using namespace std;
 
 #include"other/io.hpp"
-#include"data-structure/persistent-lazy-segtree.hpp"
+#include"ds/persistent-lazy-segtree.hpp"
 #include"modint/modint.hpp"
 
 using ll=long long;

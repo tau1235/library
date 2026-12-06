@@ -4,7 +4,7 @@
 using namespace std;
 
 #include"other/io.hpp"
-#include"data-structure/xor-segtree.hpp"
+#include"ds/xor-segtree.hpp"
 
 int op(int a,int b){return max(a,b);}
 int e(){return 0;}

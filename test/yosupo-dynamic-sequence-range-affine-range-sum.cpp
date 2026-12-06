@@ -5,7 +5,7 @@ using namespace std;
 
 #include"other/io.hpp"
 #include"modint/modint.hpp"
-#include"data-structure/splaytree.hpp"
+#include"ds/splaytree.hpp"
 
 using mint=modint998244353;
 

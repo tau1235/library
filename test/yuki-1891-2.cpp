@@ -5,7 +5,7 @@ using namespace std;
 
 #include"other/io.hpp"
 #include"modint/modint.hpp"
-#include"data-structure/xor-segtree-noncommutative.hpp"
+#include"ds/xor-segtree-noncommutative.hpp"
 
 using mint=modint998244353;
 struct S{mint a,b;};

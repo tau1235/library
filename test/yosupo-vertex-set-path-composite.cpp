@@ -5,7 +5,7 @@ using namespace std;
 
 #include"other/io.hpp"
 #include"modint/modint.hpp"
-#include"data-structure/segtree.hpp"
+#include"ds/segtree.hpp"
 #include"tree/heavy-light-decomposition.hpp"
 
 using mint=modint998244353;

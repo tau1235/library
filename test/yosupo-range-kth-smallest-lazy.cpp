@@ -4,7 +4,7 @@
 using namespace std;
 
 #include"other/io.hpp"
-#include"data-structure/persistent-lazy-segtree.hpp"
+#include"ds/persistent-lazy-segtree.hpp"
 
 int op(int a,int b){return a+b;}
 int e(){return 0;}

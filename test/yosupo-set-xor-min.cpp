@@ -4,7 +4,7 @@
 using namespace std;
 
 #include"other/io.hpp"
-#include"data-structure/binary-trie.hpp"
+#include"ds/binary-trie.hpp"
 
 int main(){
   int q;

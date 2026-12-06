@@ -4,7 +4,7 @@
 using namespace std;
 
 #include"other/io.hpp"
-#include"data-structure/segtree.hpp"
+#include"ds/segtree.hpp"
 
 using ll=long long;
 ll op(ll a,ll b){return a+b;}

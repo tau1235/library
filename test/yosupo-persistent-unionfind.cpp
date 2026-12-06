@@ -4,7 +4,7 @@
 using namespace std;
 
 #include"other/io.hpp"
-#include"data-structure/persistent-unionfind.hpp"
+#include"ds/persistent-unionfind.hpp"
 
 int main(){
   int n,q;

@@ -83,13 +83,15 @@ template<int id> struct DynamicBarrettModint{
     }
     return ret;
   }
-  friend istream &operator>>(istream &is,mint &p){
+  template<typename IO>
+  friend IO &operator>>(IO &is,mint &p){
     long long x;
     is>>x;
     p=mint(x);
     return is;
   }
-  friend ostream &operator<<(ostream &os,const mint &p){return os<<p.x;}
+  template<typename IO>
+  friend IO &operator<<(IO &os,const mint &p){return os<<p.x;}
 };
 template<int id> Barrett DynamicBarrettModint<id>::bt;
 using modint=DynamicBarrettModint<-1>;

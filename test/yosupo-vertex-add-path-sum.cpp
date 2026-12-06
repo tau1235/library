@@ -4,7 +4,7 @@
 using namespace std;
 
 #include"other/io.hpp"
-#include"data-structure/segtree.hpp"
+#include"ds/segtree.hpp"
 #include"tree/heavy-light-decomposition.hpp"
 
 using ll=long long;

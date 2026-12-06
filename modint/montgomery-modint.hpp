@@ -95,11 +95,13 @@ template<uint32_t mod> struct MontgomeryModint{
     }
     return ret;
   }
-  friend istream &operator>>(istream &is,mint &p){
+  template<typename IO>
+  friend IO &operator>>(IO &is,mint &p){
     long long x;
     is>>x;
     p=mint(x);
     return is;
   }
-  friend ostream &operator<<(ostream &os,const mint &p){return os<<p.val();}
+  template<typename IO>
+  friend IO &operator<<(IO &os,const mint &p){return os<<p.x;}
 };

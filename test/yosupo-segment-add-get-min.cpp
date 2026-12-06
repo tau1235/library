@@ -4,7 +4,7 @@
 using namespace std;
 
 #include"other/io.hpp"
-#include"data-structure/dynamic-li-chao-tree.hpp"
+#include"ds/dynamic-li-chao-tree.hpp"
 
 using ll=long long;
 ll inf=5e18;

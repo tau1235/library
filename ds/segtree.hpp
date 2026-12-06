@@ -1,12 +1,12 @@
 #pragma once
 
-template<typename S,S (*op)(S,S),S (*e)()>
-struct Segtree{
+template<typename S,auto op,auto e>
+struct Segmenttree{
   int n;
   int sz;
   vector<S> node;
-  Segtree(int n){*this=Segtree<S,op,e>(vector<S>(n,e()));}
-  Segtree(vector<S> v){
+  Segmenttree(int n){*this=Segmenttree<S,op,e>(vector<S>(n,e()));}
+  Segmenttree(vector<S> v){
     sz=v.size();
     n=1; while (n<sz) n*=2;
     node.assign(2*n,e());
@@ -36,8 +36,7 @@ struct Segtree{
     }
     return op(vl,vr);
   }
-  template<bool (*f)(S)>
-  int max_right(int l=0){
+  template<typename F> int max_right(int l,const F f){
     if (l==sz) return sz;
     l+=n;
     S p=e();
