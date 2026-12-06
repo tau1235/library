@@ -13,7 +13,7 @@ ll e(){return 0LL;}
 int main(){
 	int n,q;
 	cin>>n>>q;
-	Segtree<ll,op,e> seg(n);
+	Segmenttree<ll,op,e> seg(n);
 	for (int i=0;i<n;i++){
 		int a;
 		cin>>a;

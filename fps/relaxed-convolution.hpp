@@ -22,10 +22,10 @@ struct RelaxedConvolution{
         int l=d-1;
         for (int i=0;i<d;i++) f1[i]=f[l+i];
         for (int i=0;i<d;i++) g1[i]=g[l+i];
-        f1.NTT();g1.NTT();
+        f1.ntt();g1.ntt();
         vf.push_back(f1);vg.push_back(g1);
         for (int i=0;i<2*d;i++) f1[i]*=g1[i];
-        f1.NTT(true);
+        f1.intt();
         for (int i=0;i<d*2;i++) h[l*2+i]+=f1[i];
         break;
       }
@@ -34,9 +34,9 @@ struct RelaxedConvolution{
         fps f1(d*2),g1(d*2);
         for (int i=0;i<d;i++) f1[i]=f[l1+i];
         for (int i=0;i<d;i++) g1[i]=g[l1+i];
-        f1.NTT();g1.NTT();
+        f1.ntt();g1.ntt();
         for (int i=0;i<d*2;i++) f1[i]=f1[i]*vg[log][i]+vf[log][i]*g1[i];
-        f1.NTT(true);
+        f1.intt();
         for (int i=0;i<d*2;i++) h[l1+l2+i]+=f1[i];
       }
     }
