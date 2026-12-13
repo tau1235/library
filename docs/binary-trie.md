@@ -1,6 +1,6 @@
 ---
 title: Binary Trie
-documentation_of: data-structure/binary-trie.hpp
+documentation_of: ds/binary-trie.hpp
 ---
 
 非負整数を管理するとか

@@ -1,6 +1,6 @@
 ---
 title: XOR Segment Tree (Static)
-documentation_of: data-structure/xor-segtree-static.hpp
+documentation_of: ds/xor-segtree-static.hpp
 ---
 
 [XOR Segment Tree](https://tau1235.github.io/library/data-structure/xor-segtree.hpp) を非可換なモノイド用にしたもの。ただし、列が Static である、つまり変更はできないという条件つき。  

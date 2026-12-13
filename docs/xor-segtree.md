@@ -1,6 +1,6 @@
 ---
 title: XOR Segment Tree
-documentation_of: data-structure/xor-segtree.hpp
+documentation_of: ds/xor-segtree.hpp
 ---
 
 Segment Tree に添え字を $\rm{xor}$ する機能を追加したもの。Binary Trie にモノイドを乗せたものと考えてもいい。  

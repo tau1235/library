@@ -1,6 +1,6 @@
 ---
 title: Segment Tree
-documentation_of: data-structure/segtree.hpp
+documentation_of: ds/segtree.hpp
 ---
 
 抽象化セグメント木  
@@ -10,8 +10,8 @@ documentation_of: data-structure/segtree.hpp
 
 ## コンストラクタ
 ```cpp
-(1) SegTree<S,op,e>(int n)
-(2) SegTree<S,op,e>(vector<S> v)
+(1) Segmenttree<S,op,e>(int n)
+(2) Segmenttree<S,op,e>(vector<S> v)
 ```
 
 テンプレート引数として以下の 3 つを渡す。

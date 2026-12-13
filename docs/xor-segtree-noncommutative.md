@@ -1,6 +1,6 @@
 ---
 title: XOR Segment Tree (noncommutative)
-documentation_of: data-structure/xor-segtree-noncommutative.hpp
+documentation_of: ds/xor-segtree-noncommutative.hpp
 ---
 
 [XOR Segment Tree](https://tau1235.github.io/library/data-structure/xor-segtree.hpp) を非可換なモノイド用にしたもの。[XOR Segment Tree (Static)](https://tau1235.github.io/library/data-structure/xor-segtree-static.hpp) と違い更新も比較的速めにでき、更新と総積取得の計算量のバランスを取っているという感じになっている。使い方などは他とほぼ同じなので省略し、仕組みについて少し書いた。  
