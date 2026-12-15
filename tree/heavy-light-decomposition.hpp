@@ -15,32 +15,36 @@ struct HeavyLightDecomposition{
     g[v].push_back(u);
   }
   void build(){
-    auto dfs=[&](auto dfs,int v,int p)-> void {
-      sz[v]=1;
-      par[v]=p;
-      dep[v]=p==-1?0:dep[p]+1;
-      if (n!=1&&g[v][0]==p&&(int)g[v].size()>=2) swap(g[v][0],g[v].back());
-      for (int &u:g[v]){
-        if (u==p) continue;
-        dfs(dfs,u,v);
-        sz[v]+=sz[u];
-        if (sz[g[v][0]]<sz[u]) swap(u,g[v][0]);
-      }
-    };
-    dfs(dfs,root,-1);
-    int now=0;
-    auto dfs2=[&](auto dfs2,int v,int p)-> void {
-      if (v==root) head[v]=v;
-      euler[now]=v;
-      in[v]=now++;
-      for (int u:g[v]){
-        if (u==p) continue;
-        head[u]=u==g[v][0]?head[v]:u;
-        dfs2(dfs2,u,v);
-      }
-      out[v]=now;
-    };
-    dfs2(dfs2,root,-1);
+    {
+      auto dfs=[&](auto dfs,int v,int p)-> void {
+        sz[v]=1;
+        par[v]=p;
+        dep[v]=p==-1?0:dep[p]+1;
+        if (n!=1&&g[v][0]==p&&(int)g[v].size()>=2) swap(g[v][0],g[v].back());
+        for (int &u:g[v]){
+          if (u==p) continue;
+          dfs(dfs,u,v);
+          sz[v]+=sz[u];
+          if (sz[g[v][0]]<sz[u]) swap(g[v][0],u);
+        }
+      };
+      dfs(dfs,root,-1);
+    }
+    {
+      int now=0;
+      auto dfs=[&](auto dfs,int v,int p)-> void {
+        if (v==root) head[v]=v;
+        euler[now]=v;
+        in[v]=now++;
+        for (int u:g[v]){
+          if (u==p) continue;
+          head[u]=u==g[v][0]?head[v]:u;
+          dfs(dfs,u,v);
+        }
+        out[v]=now;
+      };
+      dfs(dfs,root,-1);
+    }
   }
   int lca(int u,int v){
     assert(0<=u&&u<n);assert(0<=v&&v<n);

@@ -5,7 +5,7 @@
 struct LCA{
   int n,root;
   vector<vector<int>> g;
-  vector<int> euler,in;
+  vector<int> in;
   vector<pair<int,int>> vp;
   static constexpr auto cmp=[](pair<int,int> a,pair<int,int> b){return a<b;};
   static constexpr auto e=[](){return pair{2e9,2e9};};
